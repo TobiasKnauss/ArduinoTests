@@ -10,5 +10,5 @@ void loop ()
 {
   m_StatusLED_On = !m_StatusLED_On;
   digitalWrite (LED_BUILTIN, m_StatusLED_On);
-  delay (100);
+  //delay (100);
 }
